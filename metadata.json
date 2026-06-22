@@ -1,0 +1,6 @@
+{
+  "name": "Cloud Storage Aggregator",
+  "description": "Combine multiple Google Google Drive accounts into a single, secure, encrypted high-capacity storage pool with real-time sync, notification alerts, and file management",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
